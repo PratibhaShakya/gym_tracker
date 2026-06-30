@@ -1,0 +1,12 @@
+numpy
+pandas
+opencv-python
+scikit-learn
+seaborn
+matplotlib
+tensorflow-macos==2.13.0
+tensorflow-metal
+tensorflow-hub
+protobuf==3.20.*
+pickle5
+joblib
